@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Downloaded raw archives & extracted data
+data/downloads/
+*.zip
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+
+# Presentation drafts, template, and submission exports
+*.pptx
+*.pdf
